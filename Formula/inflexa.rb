@@ -12,7 +12,7 @@ class Inflexa < Formula
   # Explicit rather than scanned from the URL: the asset basenames end in
   # arch tokens (arm64, x64) that Homebrew's version detection could latch
   # onto, and the pinned value keeps livecheck comparisons exact.
-  version "0.27.0"
+  version "0.28.0"
   license "Apache-2.0"
 
   livecheck do
@@ -22,23 +22,23 @@ class Inflexa < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/inflexa-ai/inflexa/releases/download/v0.27.0/inflexa-darwin-arm64"
-      sha256 "dedb939cd2ec890dfa29d592766506b3db922c8d327f43b0960d50f78d30e49a"
+      url "https://github.com/inflexa-ai/inflexa/releases/download/v0.28.0/inflexa-darwin-arm64"
+      sha256 "a15f8a4c99484b5a61437da6124d1e7269c8cd9fa1ab282872b843cbfd4b7300"
     end
     on_intel do
-      url "https://github.com/inflexa-ai/inflexa/releases/download/v0.27.0/inflexa-darwin-x64"
-      sha256 "602c614bff7b7c559025e8aebe6a9ad5f7942a12e14d68769c9c4cf4313d49be"
+      url "https://github.com/inflexa-ai/inflexa/releases/download/v0.28.0/inflexa-darwin-x64"
+      sha256 "6315b38346463b68ccc244e5eed8cb7087540fc9ad83dc293f145222e5f529e3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/inflexa-ai/inflexa/releases/download/v0.27.0/inflexa-linux-arm64"
-      sha256 "fc4140894a15d5d671c9d2c5437723e4087165d822752bea2331b2aa2cfa7716"
+      url "https://github.com/inflexa-ai/inflexa/releases/download/v0.28.0/inflexa-linux-arm64"
+      sha256 "9c054b01d8baf5adeeb188d4e2ee56a8c777c4651e15f47d9cfe35c45049f461"
     end
     on_intel do
-      url "https://github.com/inflexa-ai/inflexa/releases/download/v0.27.0/inflexa-linux-x64"
-      sha256 "ac8066990cac1fd98ee8aa21dd6a3d3c703c7e7d74357b3b8bd41f765d75aaab"
+      url "https://github.com/inflexa-ai/inflexa/releases/download/v0.28.0/inflexa-linux-x64"
+      sha256 "1fa2b8d01b17e59032e958656f2a3918017076bc9245f5bf33327ccb37530fc9"
     end
   end
 
@@ -46,7 +46,7 @@ class Inflexa < Formula
   # redistribution of them — their license/NOTICE texts must ship alongside
   # the executable (see the build script's third-party-notices rationale).
   resource "third-party-notices" do
-    url "https://github.com/inflexa-ai/inflexa/releases/download/v0.27.0/THIRD-PARTY-NOTICES.txt"
+    url "https://github.com/inflexa-ai/inflexa/releases/download/v0.28.0/THIRD-PARTY-NOTICES.txt"
     sha256 "9ffa5e11d08d59dcb52d6f9ed7d9055bfbc4d543ab82ceb42b26781868c922b8"
   end
 
